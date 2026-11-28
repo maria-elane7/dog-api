@@ -2,6 +2,8 @@
 
 Projeto desenvolvido para praticar consumo de API e JavaScript, exibindo imagens aleatórias de cachorros por meio da [Dog CEO API](https://dog.ceo/dog-api/).
 
+## Link do projeto: https://maria-elane7.github.io/dog-api/
+
 ## Funcionalidades
 
 - Exibição de uma imagem aleatória de cachorro.
